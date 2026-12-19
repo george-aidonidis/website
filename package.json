@@ -14,21 +14,20 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "now-build": "yarn run build",
     "format": "prettier --write \"src/**/*.{js,jsx}\""
   },
   "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-icons": "^5.4.0",
-    "styled-components": "^6.1.14"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0",
+    "styled-components": "^6.7.0"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
-    "prettier": "^3.4.2",
-    "vite": "^6.0.7"
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
   }
 }
