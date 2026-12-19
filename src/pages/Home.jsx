@@ -25,18 +25,23 @@ const Home = ({className}) => (
         <div className="avatar">
           <img
             className="avatar__image"
-            src="/images/avatar.jpg"
-            alt="user avatar"
+            src={siteConfig.authorAvatar}
+            alt={siteConfig.authorName}
           />
           <div className="social">
             {siteConfig.social.github && (
-              <a className="social-link github" href={siteConfig.social.github}>
+              <a
+                className="social-link github"
+                aria-label="GitHub"
+                href={siteConfig.social.github}
+              >
                 <FaGithub className="social-icon" size="32" />
               </a>
             )}
             {siteConfig.social.linkedin && (
               <a
                 className="social-link linkedin"
+                aria-label="LinkedIn"
                 href={siteConfig.social.linkedin}
               >
                 <FaLinkedin className="social-icon" size="32" />
@@ -45,6 +50,7 @@ const Home = ({className}) => (
             {siteConfig.social.twitter && (
               <a
                 className="social-link twitter"
+                aria-label="Twitter"
                 href={siteConfig.social.twitter}
               >
                 <FaTwitter className="social-icon" size="32" />
@@ -53,6 +59,7 @@ const Home = ({className}) => (
             {siteConfig.social.email && (
               <a
                 className="social-link email"
+                aria-label="Email"
                 href={`mailto:${siteConfig.social.email}`}
               >
                 <FaEnvelope className="social-icon" size="32" />
