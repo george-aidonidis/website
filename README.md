@@ -1,6 +1,6 @@
 # website
 
-Personal website built with gatsby and ❤️
+Personal website built with React, Vite and ❤️
 
 ## Develop :metal:
 
