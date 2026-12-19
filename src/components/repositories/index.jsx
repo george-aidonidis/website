@@ -14,9 +14,12 @@ const Repositories = ({ className }) => {
     fetch(endpoint)
       .then((res) => res.json())
       .then((data) => {
+        // GitHub returns an error object (not an array) when rate-limited
         if (Array.isArray(data) && data.length) {
           setRepos(data)
           setStatus('ready')
+        } else {
+          setStatus('error')
         }
       })
       .catch(() => {
@@ -31,6 +34,14 @@ const Repositories = ({ className }) => {
         <div className="repositories__loader">
           <Loader />
         </div>
+      )}
+      {status === 'error' && (
+        <p>
+          Couldn't load repositories right now.{' '}
+          <a href={`https://github.com/${siteConfig.githubUsername}`}>
+            See them on GitHub
+          </a>
+        </p>
       )}
       {status === 'ready' && repos && (
         <>
