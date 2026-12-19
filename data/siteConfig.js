@@ -4,7 +4,7 @@ export default {
   authorName: 'George Aidonidis',
   githubUsername: 'George-Aidonidis',
   authorAvatar: '/images/avatar.jpg',
-  authorDescription: `Software Developer 👨‍💻. Currently working as a frontend developer and in ❤️ with <strong>Javascript & React.</strong>
+  authorDescription: `Senior Software Engineer 👨‍💻. Currently working as a frontend developer and in ❤️ with <strong>Javascript & React.</strong>
         Occasionally drafting random thoughts at
         <a href="https://dunno-blog.now.sh">dunno-blog</a>
 	`,
@@ -16,7 +16,7 @@ export default {
         year: '2019',
       },
       duration: null,
-      occupation: 'Senior Frontend Engineer',
+      occupation: 'Senior Software Engineer',
       description: `Extracting small web components to be used by Toptal's main platform.`,
     },
     {
@@ -26,7 +26,7 @@ export default {
         year: '2019',
       },
       duration: '8 months',
-      occupation: 'Senior Frontend Engineer',
+      occupation: 'Senior Software Engineer',
       description:
         'Developed React & JS frontend reusable components and web applications.',
     },
