@@ -1,6 +1,7 @@
 {
   "name": "george-aidonidis",
   "private": true,
+  "type": "module",
   "version": "0.1.0",
   "description": "Personal website",
   "license": "MIT",

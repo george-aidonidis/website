@@ -70,6 +70,7 @@ const Header = () => (
       </HeaderLinkGroup>
       <GithubLink
         href={`https://github.com/${siteConfig.githubUsername}`}
+        aria-label="GitHub profile"
         target="_blank"
         rel="noopener noreferrer"
       >
