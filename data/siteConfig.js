@@ -4,7 +4,7 @@ export default {
   authorName: 'George Aidonidis',
   githubUsername: 'George-Aidonidis',
   authorAvatar: '/images/avatar.jpg',
-  authorDescription: `Software Developer 👨‍💻. Currently working as a frontend developer and in ❤️ with <strong>Javascript & React.</strong>
+  authorDescription: `Senior Software Engineer 👨‍💻. Currently working as a frontend developer and in ❤️ with <strong>Javascript & React.</strong>
         Occasionally drafting random thoughts at
         <a href="https://dunno-blog.now.sh">dunno-blog</a>
 	`,
