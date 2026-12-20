@@ -41,4 +41,9 @@ export default styled(Hero)`
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+
+  /* iOS Safari doesn't support fixed backgrounds */
+  @media (hover: none) {
+    background-attachment: scroll;
+  }
 `

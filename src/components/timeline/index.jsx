@@ -33,7 +33,7 @@ const Timeline = ({className}) => {
 
 export default styled(Timeline)`
   position: relative;
-  :before {
+  &:before {
     content: '';
     display: block;
     position: absolute;
@@ -122,6 +122,13 @@ export default styled(Timeline)`
 
   .timeline__title--small {
     font-size: 10px;
+  }
+
+  /* single column on phones: the centre line would cross the cards */
+  @media (max-width: 575px) {
+    &:before {
+      display: none;
+    }
   }
 
   @media (min-width: 576px) {

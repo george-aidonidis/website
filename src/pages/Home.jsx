@@ -1,6 +1,7 @@
 import React from 'react'
 import styled from 'styled-components'
-import {FaGithub, FaLinkedin, FaEnvelope, FaTwitter} from 'react-icons/fa'
+import {FaGithub, FaLinkedin, FaEnvelope} from 'react-icons/fa'
+import {FaXTwitter} from 'react-icons/fa6'
 import siteConfig from '../../data/siteConfig'
 
 import Layout from '../components/layout'
@@ -47,13 +48,13 @@ const Home = ({className}) => (
                 <FaLinkedin className="social-icon" size="32" />
               </a>
             )}
-            {siteConfig.social.twitter && (
+            {siteConfig.social.x && (
               <a
-                className="social-link twitter"
-                aria-label="Twitter"
-                href={siteConfig.social.twitter}
+                className="social-link x"
+                aria-label="X"
+                href={siteConfig.social.x}
               >
-                <FaTwitter className="social-icon" size="32" />
+                <FaXTwitter className="social-icon" size="32" />
               </a>
             )}
             {siteConfig.social.email && (
@@ -92,7 +93,9 @@ export default styled(Home)`
 
   .avatar__image {
     box-shadow: 3px 3px 15px 0px rgba(0, 0, 0, 0.75);
-    max-width: 200px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
     border-radius: 100px;
     margin: 0 auto 24px;
   }
@@ -107,8 +110,8 @@ export default styled(Home)`
     color: #555;
   }
 
-  a.social-link.twitter:hover {
-    color: #1da1f2;
+  a.social-link.x:hover {
+    color: #000;
   }
 
   a.social-link.github:hover {

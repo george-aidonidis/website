@@ -15,9 +15,10 @@ export default {
         month: 'Dec',
         year: '2019',
       },
-      duration: null,
+      duration: '7 years',
       occupation: 'Senior Software Engineer',
-      description: `Extracting small web components to be used by Toptal's main platform.`,
+      description:
+        "Built the billing system for ExpertCrowd end to end and owned the shared Billing SDK that Toptal's client-facing apps use for checkout, digital wallets and payouts.",
     },
     {
       company: 'Omilia LTD',
@@ -25,32 +26,32 @@ export default {
         month: 'Mar',
         year: '2019',
       },
-      duration: '8 months',
+      duration: '9 months',
       occupation: 'Senior Software Engineer',
       description:
-        'Developed React & JS frontend reusable components and web applications.',
+        "Built the web app for Omilia's flagship visual editor and a GraphQL API in Node.js, and ran TDD workshops that raised test coverage from 30% to 70%.",
     },
     {
-      company: 'TheChatShop',
+      company: 'The Chat Shop',
       begin: {
-        month: 'apr',
+        month: 'Apr',
         year: '2017',
       },
       duration: '1 year & 11 months',
-      occupation: 'Fullstack Javascript Developer',
+      occupation: 'Full Stack Engineer',
       description:
-        'Development and maintenance of web applications for the chat industry.',
+        "Shipped a self-service chat installation app and re-architected the company's hapi.js monolith into Node.js microservices with RabbitMQ.",
     },
     {
-      company: 'Ortec',
+      company: 'ORTEC',
       begin: {
-        month: 'feb',
+        month: 'Feb',
         year: '2015',
       },
       duration: '2 years & 2 months',
       occupation: 'Software Engineer',
       description:
-        'Started building Windows & Windows Phone applications eventually focused on Javascript mobile & web applications.',
+        'Built web and cross-platform mobile apps for sharing company news with employees, and raised test coverage from 0% to 50% in one month.',
     },
     {
       company: 'OTE',
@@ -65,7 +66,7 @@ export default {
     },
   ],
   social: {
-    twitter: 'https://twitter.com/geoaido',
+    x: 'https://x.com/geoaido',
     linkedin: 'https://www.linkedin.com/in/georgeaidonidis',
     github: 'https://github.com/George-Aidonidis',
     email: 'george.aidonidis@gmail.com',
