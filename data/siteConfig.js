@@ -15,7 +15,7 @@ export default {
         month: 'Dec',
         year: '2019',
       },
-      duration: '7 years',
+      duration: null,
       occupation: 'Senior Software Engineer',
       description:
         "Built the billing system for ExpertCrowd end to end and owned the shared Billing SDK that Toptal's client-facing apps use for checkout, digital wallets and payouts.",
