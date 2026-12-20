@@ -40,7 +40,7 @@ export default {
       duration: '1 year & 11 months',
       occupation: 'Full Stack Engineer',
       description:
-        "Shipped a self-service chat installation app and re-architected the company's hapi.js monolith into Node.js microservices with RabbitMQ.",
+        "Built an operations dashboard for team leaders and managers to monitor live conversations and review chat quality, shipped a self-service chat installation app, and re-architected the company's hapi.js monolith into Node.js microservices with RabbitMQ.",
     },
     {
       company: 'ORTEC',
