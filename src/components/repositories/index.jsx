@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import React, {useState, useEffect} from 'react'
 import styled from 'styled-components'
 import siteConfig from '../../../data/siteConfig'
 
@@ -6,7 +6,7 @@ import Loader from '../loader'
 
 const endpoint = `https://api.github.com/users/${siteConfig.githubUsername}/repos?type=owner&sort=updated&per_page=5&page=1`
 
-const Repositories = ({ className }) => {
+const Repositories = ({className}) => {
   const [repos, setRepos] = useState([])
   const [status, setStatus] = useState('loading')
 
@@ -29,7 +29,6 @@ const Repositories = ({ className }) => {
 
   return (
     <div className={className}>
-      <h2>Latest repositories on Github</h2>
       {status === 'loading' && (
         <div className="repositories__loader">
           <Loader />
@@ -54,7 +53,12 @@ const Repositories = ({ className }) => {
                   </a>
                   <div>{repo.description}</div>
                   <div className="repositories__repo-date">
-                    Updated: {new Date(repo.updated_at).toUTCString()}
+                    Updated{' '}
+                    {new Date(repo.updated_at).toLocaleDateString('en-GB', {
+                      day: 'numeric',
+                      month: 'short',
+                      year: 'numeric',
+                    })}
                   </div>
                   <div className="repositories__repo-star">
                     ★ {repo.stargazers_count}
@@ -82,12 +86,12 @@ export default styled(Repositories)`
 
   .repositories__repo-link {
     text-decoration: none;
-    color: #25303b;
+    color: var(--text);
   }
 
   .repositories__repo-date {
-    color: #bbb;
-    font-size: 10px;
+    color: var(--muted);
+    font-size: 0.8rem;
   }
 
   .repositories__repo-star {
@@ -101,6 +105,8 @@ export default styled(Repositories)`
   }
 
   hr {
-    margin-top: 16px;
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 16px 0;
   }
 `
