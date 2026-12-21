@@ -1,8 +1,12 @@
+// Whole years since the first engineering job (Feb 2015), so the number never goes stale
+const years = Math.floor(
+  (Date.now() - Date.UTC(2015, 1)) / (365.25 * 24 * 60 * 60 * 1000),
+)
+
 export default {
   name: 'George Aidonidis',
   title: 'Senior Software Engineer',
-  pitch:
-    'I build web products with TypeScript, React, Node.js, GraphQL and PostgreSQL, with a focus on billing, payments and AI-native software development.',
+  pitch: `Full-stack engineer with ${years}+ years of experience. I build web products with TypeScript, React, Node.js, GraphQL and PostgreSQL, with a focus on billing, payments and AI-native software development.`,
   location: 'Based in Greece · Working remotely since 2017',
   avatar: '/images/avatar.jpg',
   githubUsername: 'George-Aidonidis',
@@ -10,48 +14,6 @@ export default {
     "Since 2019 I have worked on Toptal's billing and payments platform. I designed and built the billing system for a new Toptal product end to end, from the database schema and server-side APIs to payment webhooks, invoicing and refunds. I also own a shared billing library that Toptal's client-facing applications use for checkout, digital wallets and payouts, and I brought Apple Pay and Google Pay to Toptal's checkout.",
     'I build through agentic development. AI coding agents (Claude Code, Codex) write the code, while I own the approach and verify every change before it reaches other engineers. I keep pull requests small, because whatever gets merged becomes the pattern the next agent copies. I also build shareable Claude Code skills that other engineers use, and I verify each change with automated checks, plus manual testing for higher-risk work.',
     'I mentor interns, junior, mid-level and senior engineers.',
-  ],
-  jobs: [
-    {
-      company: 'Toptal',
-      role: 'Senior Software Engineer',
-      dates: 'Dec 2019 – present',
-      bullets: [
-        "Designed and built ExpertCrowd's billing system end to end. It reached production in four months.",
-        'Own the shared Billing SDK for checkout, digital wallets and payouts.',
-        "Made the client portal's visual tests about 40% faster by fixing a Tailwind config that compiled about 8,000 unneeded files into every build.",
-        'Mentor interns, junior and mid-level engineers. Four interns I coached received full-time offers.',
-      ],
-    },
-    {
-      company: 'Omilia',
-      role: 'Senior Software Engineer',
-      dates: 'Mar 2019 – Dec 2019',
-      bullets: [
-        'Built the web app for the flagship product, a flowchart editor for automated phone support.',
-        'Ran TDD workshops for the whole company. Test coverage on the flagship product went from 30% to 70%.',
-        'Replaced a Django REST endpoint with a Node.js GraphQL API.',
-      ],
-    },
-    {
-      company: 'The Chat Shop',
-      role: 'Full Stack Engineer',
-      dates: 'Apr 2017 – Mar 2019',
-      bullets: [
-        'Built an operations dashboard for team leaders and managers to monitor live conversations and review chat quality.',
-        'Re-architected a hapi.js monolith into Node.js microservices with RabbitMQ.',
-        'Shipped a self-service chat installation app with a plugin system.',
-      ],
-    },
-    {
-      company: 'ORTEC',
-      role: 'Software Engineer',
-      dates: 'Feb 2015 – Apr 2017',
-      bullets: [
-        'Built web and iOS/Android apps that companies across Europe used to share internal news with employees.',
-        'Introduced automated testing. Coverage went from 0% to 50% in one month.',
-      ],
-    },
   ],
   skills: [
     {

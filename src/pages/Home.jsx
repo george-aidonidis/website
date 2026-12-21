@@ -98,29 +98,6 @@ const Section = styled.section`
   }
 `
 
-const Job = styled.article`
-  margin-bottom: 32px;
-
-  h3 {
-    font-size: 1.1rem;
-  }
-
-  ul {
-    margin: 8px 0 0;
-    padding-left: 20px;
-  }
-
-  li {
-    margin-bottom: 6px;
-  }
-`
-
-const JobMeta = styled.p`
-  color: var(--muted);
-  font-size: 0.95rem;
-  margin: 2px 0 0;
-`
-
 const Skills = styled.dl`
   display: grid;
   grid-template-columns: 200px 1fr;
@@ -189,23 +166,6 @@ const Home = () => (
     </Section>
 
     <Section>
-      <h2>Experience</h2>
-      {site.jobs.map((job) => (
-        <Job key={job.company}>
-          <h3>{job.company}</h3>
-          <JobMeta>
-            {job.role} · {job.dates}
-          </JobMeta>
-          <ul>
-            {job.bullets.map((bullet) => (
-              <li key={bullet}>{bullet}</li>
-            ))}
-          </ul>
-        </Job>
-      ))}
-    </Section>
-
-    <Section>
       <h2>Skills</h2>
       <Skills>
         {site.skills.map((group) => (
@@ -222,17 +182,6 @@ const Home = () => (
       <Repositories />
     </Section>
 
-    <Section>
-      <h2>Writing</h2>
-      <Links>
-        {site.writing.map((link) => (
-          <a key={link.url} href={link.url}>
-            {link.label}
-          </a>
-        ))}
-      </Links>
-    </Section>
-
     <Footer>
       <p>
         Want to talk? Email me at{' '}
@@ -240,6 +189,11 @@ const Home = () => (
         me on <a href={site.social.linkedin}>LinkedIn</a>.
       </p>
       <Links>
+        {site.writing.map((link) => (
+          <a key={link.url} href={link.url}>
+            {link.label}
+          </a>
+        ))}
         <a href={site.social.x}>X</a>
       </Links>
     </Footer>
