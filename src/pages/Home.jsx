@@ -100,7 +100,7 @@ const Section = styled.section`
 
 const Skills = styled.dl`
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: max-content 1fr;
   gap: 10px 24px;
   margin: 0;
 

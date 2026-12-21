@@ -27,12 +27,13 @@ export default {
         'Stripe, Apple Pay, Google Pay, invoicing, refunds, payouts, webhooks',
     },
     {
-      area: 'Web apps & APIs',
+      area: 'Web applications & APIs',
       items: 'TypeScript, React, Next.js, Node.js, Express, GraphQL, REST APIs',
     },
     {
       area: 'Shared libraries',
-      items: 'SDKs and UI kits that other teams build on, Storybook',
+      items:
+        'SDKs and UI kits that other teams build on, with Storybook stories and tests',
     },
     {
       area: 'Data & infrastructure',
