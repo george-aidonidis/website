@@ -4,6 +4,8 @@
   --muted: #5b6470;
   --border: #e3e6ea;
   --accent: #c0392b;
+  --primary: #25303b;
+  --on-primary: #fff;
   color-scheme: light dark;
 }
 
@@ -14,6 +16,8 @@
     --muted: #9aa3ad;
     --border: #2a3038;
     --accent: #ff6b5e;
+    --primary: #536a83;
+    --on-primary: #fff;
   }
 }
 

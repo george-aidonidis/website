@@ -75,14 +75,14 @@ const Button = styled.a`
   }
 
   &.primary {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--bg);
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--on-primary);
   }
 
   &.primary:hover {
     opacity: 0.9;
-    color: var(--bg);
+    color: var(--on-primary);
   }
 `
 
