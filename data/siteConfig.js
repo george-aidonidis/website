@@ -11,20 +11,6 @@ export default {
     'I build through agentic development. AI coding agents (Claude Code, Codex) write the code, while I own the approach and verify every change before it reaches other engineers. I keep pull requests small, because whatever gets merged becomes the pattern the next agent copies. I also build shareable Claude Code skills that other engineers use, and I verify each change with automated checks, plus manual testing for higher-risk work.',
     'I mentor interns, junior, mid-level and senior engineers.',
   ],
-  work: [
-    {
-      title: 'ExpertCrowd billing',
-      text: "Toptal's new product, ExpertCrowd, needed billing from scratch. I designed and built it end to end with Next.js, React and Supabase: the PostgreSQL schema, server-side APIs, Stripe and HyperWallet webhooks, OFAC screening, credit purchases, invoicing and refunds. It went to production in four months.",
-    },
-    {
-      title: 'Billing SDK',
-      text: "Billing code lived inside a single app. I wrote the RFC that added domain packages to Toptal's shared UI kit, then took ownership of the Billing SDK: React packages for checkout, digital wallets and payouts that Toptal's client-facing apps use.",
-    },
-    {
-      title: 'Apple Pay and Google Pay',
-      text: "I led the project that brought both to Toptal's client portal. I built the proof of concept across client and server, then shipped it as a reusable wallet button in the Billing SDK, used by the client and staff portals.",
-    },
-  ],
   jobs: [
     {
       company: 'Toptal',

@@ -98,27 +98,6 @@ const Section = styled.section`
   }
 `
 
-const Cards = styled.div`
-  display: grid;
-  gap: 16px;
-`
-
-const Card = styled.article`
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 20px 22px;
-
-  h3 {
-    font-size: 1.1rem;
-    margin-bottom: 8px;
-  }
-
-  p {
-    margin: 0;
-  }
-`
-
 const Job = styled.article`
   margin-bottom: 32px;
 
@@ -207,18 +186,6 @@ const Home = () => (
       {site.about.map((paragraph) => (
         <p key={paragraph}>{paragraph}</p>
       ))}
-    </Section>
-
-    <Section>
-      <h2>Selected work</h2>
-      <Cards>
-        {site.work.map((item) => (
-          <Card key={item.title}>
-            <h3>{item.title}</h3>
-            <p>{item.text}</p>
-          </Card>
-        ))}
-      </Cards>
     </Section>
 
     <Section>

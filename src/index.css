@@ -3,7 +3,6 @@
   --text: #1f2328;
   --muted: #5b6470;
   --border: #e3e6ea;
-  --card: #f7f8fa;
   --accent: #c0392b;
   color-scheme: light dark;
 }
@@ -14,7 +13,6 @@
     --text: #e6e8eb;
     --muted: #9aa3ad;
     --border: #2a3038;
-    --card: #181c21;
     --accent: #ff6b5e;
   }
 }
