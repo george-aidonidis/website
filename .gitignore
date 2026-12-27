@@ -56,7 +56,7 @@ typings/
 
 # build output
 dist/
-dist-server/
+.astro/
 
 # Mac files
 .DS_Store

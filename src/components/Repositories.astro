@@ -1,0 +1,122 @@
+---
+import site from '../../data/siteConfig'
+
+const endpoint = `https://api.github.com/users/${site.githubUsername}/repos?type=owner&sort=updated&per_page=5&page=1`
+---
+
+<div id="repositories" data-endpoint={endpoint}>
+  <div class="loader">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+  <p class="error" hidden>
+    Couldn't load repositories right now.{' '}
+    <a href={site.social.github}>See them on GitHub</a>
+  </p>
+  <template>
+    <div class="repo">
+      <a>
+        <strong></strong>
+      </a>
+      <div class="description"></div>
+      <div class="date"></div>
+      <div class="star"></div>
+    </div>
+    <hr />
+  </template>
+</div>
+
+<script>
+  const root = document.querySelector('#repositories')
+  const template = root.querySelector('template')
+
+  const row = (repo) => {
+    const el = template.content.cloneNode(true)
+    const updated = new Date(repo.updated_at).toLocaleDateString('en-GB', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+    })
+    el.querySelector('a').href = repo.html_url
+    el.querySelector('strong').textContent = repo.name
+    el.querySelector('.description').textContent = repo.description
+    el.querySelector('.date').textContent = `Updated ${updated}`
+    el.querySelector('.star').textContent = `★ ${repo.stargazers_count}`
+    return el
+  }
+
+  try {
+    const repos = await (await fetch(root.dataset.endpoint)).json()
+    // GitHub returns an error object (not an array) when rate-limited
+    if (!Array.isArray(repos) || !repos.length) throw new Error('No repos')
+    root.append(...repos.map(row))
+  } catch {
+    root.querySelector('.error').hidden = false
+  }
+  root.querySelector('.loader').remove()
+</script>
+
+<style>
+  .repo {
+    position: relative;
+  }
+
+  .repo a {
+    text-decoration: none;
+    color: var(--text);
+  }
+
+  .date {
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+
+  .star {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 16px 0;
+  }
+
+  .loader {
+    position: relative;
+    width: 64px;
+    height: 64px;
+  }
+
+  .loader div {
+    position: absolute;
+    width: 51px;
+    height: 51px;
+    margin: 6px;
+    border: 6px solid;
+    border-color: var(--muted) transparent transparent transparent;
+    border-radius: 50%;
+    animation: spin 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+  }
+
+  .loader div:nth-child(1) {
+    animation-delay: -0.45s;
+  }
+
+  .loader div:nth-child(2) {
+    animation-delay: -0.3s;
+  }
+
+  .loader div:nth-child(3) {
+    animation-delay: -0.15s;
+  }
+
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+</style>
