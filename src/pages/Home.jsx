@@ -135,6 +135,11 @@ const Footer = styled.footer`
   color: var(--muted);
 `
 
+const Note = styled.p`
+  font-size: 0.85rem;
+  margin: 0;
+`
+
 const Home = () => (
   <Page>
     <Intro>
@@ -196,6 +201,10 @@ const Home = () => (
         ))}
         <a href={site.social.x}>X</a>
       </Links>
+      <Note>
+        This site uses Vercel Web Analytics, which counts visits anonymously and
+        without cookies.
+      </Note>
     </Footer>
   </Page>
 )
