@@ -11,7 +11,7 @@ export default {
   avatar: '/images/avatar.jpg',
   githubUsername: 'George-Aidonidis',
   about: [
-    "Since 2019 I have worked on Toptal's billing and payments platform. I designed and built the billing system for a new Toptal product end to end, from the database schema and server-side APIs to payment webhooks, invoicing and refunds. I also own a shared billing library that Toptal's client-facing applications use for checkout, digital wallets and payouts, and I brought Apple Pay and Google Pay to Toptal's checkout.",
+    "I've been a software engineer since 2015. I work across the stack, from database schemas and APIs to the React components that use them, and for the last several years I've focused on billing and payments.",
     'I build through agentic development. AI coding agents (Claude Code, Codex) write the code, while I own the approach and verify every change before it reaches other engineers. I keep pull requests small, because whatever gets merged becomes the pattern the next agent copies. I also build shareable Claude Code skills that other engineers use, and I verify each change with automated checks, plus manual testing for higher-risk work.',
     'I mentor interns, junior, mid-level and senior engineers.',
   ],
