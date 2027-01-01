@@ -1,0 +1,44 @@
+---
+import {getCollection} from 'astro:content'
+import BlogNav from '../../components/BlogNav.astro'
+import PostDate from '../../components/PostDate.astro'
+import Layout from '../../layouts/Layout.astro'
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => b.data.date - a.data.date,
+)
+---
+
+<Layout
+  title="Blog – George Aidonidis"
+  description="Posts by George Aidonidis about software engineering."
+>
+  <BlogNav />
+  <h1>Blog</h1>
+  <ul>
+    {posts.map(({id, data}) => (
+      <li>
+        <a href={`/blog/${id}/`}>{data.title}</a>
+        <PostDate date={data.date} />
+      </li>
+    ))}
+  </ul>
+  <a href="/rss.xml">RSS</a>
+</Layout>
+
+<style>
+  ul {
+    list-style: none;
+    margin: 32px 0 40px;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 24px;
+  }
+
+  li a {
+    display: block;
+    font-weight: 600;
+  }
+</style>

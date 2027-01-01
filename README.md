@@ -13,6 +13,10 @@ yarn
 yarn dev
 ```
 
+## Write a post
+
+Add a Markdown file to `src/content/blog` with a `title`, `description` and `date` at the top. The file name becomes the URL, so `small-prs.md` is `/blog/small-prs/`.
+
 ## Contributing
 
 1. Fork it (<https://github.com/george-aidonidis/website/fork>)
