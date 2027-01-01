@@ -1,12 +1,15 @@
 # website
 
-Personal website built with React, Vite and ❤️
+Personal website built with Astro and ❤️
 
 ## Develop :metal:
+
+Needs Node 22.23.4 or newer (even-numbered versions only).
 
 ```sh
 git clone git@github.com:george-aidonidis/website.git
 cd website
+yarn
 yarn dev
 ```
 

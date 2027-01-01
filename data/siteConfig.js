@@ -1,5 +1,5 @@
-// Whole years since the first engineering job (Feb 2015), so the number never goes stale
-const years = Math.floor(
+// Whole years since the first engineering job (Feb 2015), counted when the site is built
+export const years = Math.floor(
   (Date.now() - Date.UTC(2015, 1)) / (365.25 * 24 * 60 * 60 * 1000),
 )
 
