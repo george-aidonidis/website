@@ -1,0 +1,51 @@
+---
+import {getCollection, render} from 'astro:content'
+import BlogNav from '../../components/BlogNav.astro'
+import PostDate from '../../components/PostDate.astro'
+import Layout from '../../layouts/Layout.astro'
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog')
+  return posts.map((post) => ({params: {id: post.id}, props: {post}}))
+}
+
+const {post} = Astro.props
+const {title, description, date} = post.data
+const {Content} = await render(post)
+---
+
+<Layout
+  title={`${title} – George Aidonidis`}
+  description={description}
+  type="article"
+>
+  <BlogNav />
+  <article>
+    <h1>{title}</h1>
+    <PostDate date={date} />
+    <div class="content">
+      <Content />
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .content {
+    margin-top: 32px;
+  }
+
+  /* Markdown output doesn't get scoped attributes */
+  .content :global(h2) {
+    margin: 40px 0 12px;
+  }
+
+  .content :global(h3) {
+    margin: 28px 0 8px;
+  }
+
+  .content :global(img) {
+    display: block;
+    height: auto;
+    border-radius: 8px;
+  }
+</style>

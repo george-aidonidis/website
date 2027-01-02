@@ -1,0 +1,68 @@
+---
+import '../index.css'
+
+const {title, description, type = 'website'} = Astro.props
+const url = new URL(Astro.url.pathname, Astro.site)
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favico.png" />
+    <link rel="apple-touch-icon" href="/favico.png" />
+    <meta name="theme-color" content="#4b0082" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="George Aidonidis"
+      href="/rss.xml"
+    />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={type} />
+    <meta property="og:url" content={url} />
+    <meta
+      property="og:image"
+      content="https://iamgeorge.dev/images/avatar.jpg?v=2"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:creator" content="@geoaido" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta
+      name="twitter:image"
+      content="https://iamgeorge.dev/images/avatar.jpg?v=2"
+    />
+    <slot name="head" />
+  </head>
+  <body>
+    <main>
+      <slot />
+    </main>
+    <script is:inline>
+      window.va =
+        window.va ||
+        function () {
+          ;(window.vaq = window.vaq || []).push(arguments)
+        }
+    </script>
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
+  </body>
+</html>
+
+<style>
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+
+    @media (max-width: 600px) {
+      padding-top: 40px;
+    }
+  }
+</style>

@@ -15,9 +15,10 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "format": "prettier --write \"src/**/*.astro\""
+    "format": "prettier --write \"src/**/*.{astro,js}\""
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.20",
     "astro": "^7.5.3"
   },
   "engines": {

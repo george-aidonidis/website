@@ -46,8 +46,8 @@ export default {
     },
   ],
   writing: [
+    {label: 'Blog', url: '/blog/'},
     {label: 'Medium', url: 'https://medium.com/@george-aidonidis'},
-    {label: 'dunno-blog', url: 'https://dunno-blog.now.sh'},
   ],
   social: {
     email: 'george.aidonidis@gmail.com',

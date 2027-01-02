@@ -1,0 +1,19 @@
+---
+const {date} = Astro.props
+---
+
+<time datetime={date.toISOString().slice(0, 10)}>
+  {date.toLocaleDateString('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  })}
+</time>
+
+<style>
+  time {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
