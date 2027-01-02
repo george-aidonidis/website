@@ -7,6 +7,16 @@ import Layout from '../../layouts/Layout.astro'
 const posts = (await getCollection('blog')).sort(
   (a, b) => b.data.date - a.data.date,
 )
+
+// The post's first paragraph without tags, cut at a whole word
+const intro = (post) => {
+  const text = post.rendered.html
+    .match(/<p>(.*?)<\/p>/s)[1]
+    .replace(/<[^>]+>/g, '')
+  return text.length > 140
+    ? `${text.slice(0, 140).replace(/\s+\S*$/, '')}…`
+    : text
+}
 ---
 
 <Layout
@@ -16,10 +26,11 @@ const posts = (await getCollection('blog')).sort(
   <BlogNav />
   <h1>Blog</h1>
   <ul>
-    {posts.map(({id, data}) => (
+    {posts.map((post) => (
       <li>
-        <a href={`/blog/${id}/`}>{data.title}</a>
-        <PostDate date={data.date} />
+        <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+        <PostDate date={post.data.date} />
+        <p set:html={intro(post)} />
       </li>
     ))}
   </ul>
@@ -34,11 +45,15 @@ const posts = (await getCollection('blog')).sort(
   }
 
   li {
-    margin-bottom: 24px;
+    margin-bottom: 32px;
   }
 
   li a {
     display: block;
     font-weight: 600;
+  }
+
+  li p {
+    margin: 8px 0 0;
   }
 </style>
